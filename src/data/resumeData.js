@@ -132,7 +132,7 @@ Let’s build something that doesn’t just work — it dominates.`,
       { title: "22nd rank in Engineers' Day Mega Quiz 2025 out of 500+ teams", organization: "JSREC", date: "Sep '25" }
     ],
     education: [
-      { school: "Lovely Professional University", degree: "B.Tech Computer Science", score: "CGPA: 7.0", dates: "Aug '23 - Present" },
+      { school: "Lovely Professional University", degree: "B.Tech Computer Science", score: "CGPA: 7.1", dates: "Aug '23 - Present" },
       { school: "Oxford Vit Academy", degree: "Intermediate MPC", score: "81.8%", dates: "Apr '21 - Mar '23" },
       { school: "Tiny Tots High School", degree: "Matriculation", score: "98.8%", dates: "Apr '20 - Mar '21" }
     ],
