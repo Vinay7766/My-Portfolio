@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { resumeData } from './data/resumeData';
 import Header from './components/Header';
 import Footer from './components/Footer';
@@ -12,14 +12,12 @@ import Education from './components/sections/Education';
 import Contact from './components/sections/Contact';
 
 function App() {
-  const [persona, setPersona] = useState('technical');
-
-  const data = resumeData[persona];
+  const data = resumeData.technical;
   const sharedData = resumeData.shared;
 
   return (
     <div className="app-container">
-      <Header persona={persona} setPersona={setPersona} contact={sharedData.contact} />
+      <Header />
 
       <main>
         <Hero data={data.hero} contact={sharedData.contact} />
