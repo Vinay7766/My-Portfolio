@@ -5,15 +5,13 @@ export const resumeData = {
       title: "Data Scientist & Software Engineer",
       subtitle: "Code, data, and curiosity—shipped as products. Solving real problems with data and code end‑to‑end. From raw insights to intelligent apps — I architect the future."
     },
-    about: `I don’t just collect data — I hunt for the signal that changes everything.
+    about: `I’m Kalangi Likhith Arya Vinay Kumar, a B.Tech Computer Science and Engineering student at Lovely Professional University who builds practical software across desktop, mobile, backend, and data science.
 
-My journey began when I realized most companies are drowning in information but starving for real intelligence. Over the past seven years, I’ve obsessively bridged that gap as a Data Analyst, Data Scientist, full-stack Software Developer, and mobile App Engineer. From building predictive models that drive double-digit revenue growth to engineering dashboards that bring instant clarity and shipping consumer apps that users open daily, I transform raw data and ideas into intelligent, high-impact systems that feel almost alive.
+My work focuses on shipping complete, privacy-conscious products. I built Quickno, a global hotkey-driven desktop AI assistant using Tauri, Rust, React, and TypeScript with an on-device BYOK architecture, and RingShare, an offline-first roommate-aware Android alarm app powered by Flutter, native Kotlin, Firebase, and a stateless Cloudflare Workers backend.
 
-What truly sets me apart is not just my technical expertise in Python, SQL, Tableau/Power BI, React Native, Node.js, AWS, and TensorFlow. It’s the way I think. I approach every project as a product owner who codes and a data scientist who ships pixel-perfect experiences. I speak fluent business, data, and user experience — a rare combination that lets me deliver simple, high-ROI solutions faster than most specialists.
+On the data and machine learning side, I work with Python, NumPy, Pandas, Scikit-learn, Matplotlib, and Seaborn to clean datasets, run exploratory analysis, and build regression and classification models—including Commodity Market Analysis and an Airbnb listings analytics project completed during IBM SkillsBuild’s Data Analytics with LLMs program.
 
-I’m not here to fill a role. I’m here to multiply your impact. When I’m not turning datasets into strategic weapons or apps into daily habits, you’ll find me mentoring talent, contributing to open-source tools, or exploring generative AI and autonomous systems.
-
-Let’s build something that doesn’t just work — it dominates.`,
+Alongside building, I sharpen my problem-solving through 100+ DSA problems and competitive events, earning Top 30 out of 480+ teams in Smart India Hackathon 2023, 5th place in IIM Visakhapatnam’s Bears & Bulls Equity Research Competition, and 22nd out of 500+ teams in the Engineers’ Day Mega Quiz 2025.`,
     skills: [
       "C++", "Java", "Python", "SQL", "Pandas", "Scikit-learn", "Streamlit",
       "Hypothesis Testing", "Data Preprocessing", "Git/GitHub", "MySQL"
